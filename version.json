@@ -1,7 +1,7 @@
 {
-  "versionCode": 3,
-  "versionName": "1.1.1",
-  "apkUrl": "https://github.com/nfdlstudio1/nanamix/releases/download/v1.1.1/NanaMix-1.1.1.apk",
-  "notes": "Semua knob diganti slider geser yang mudah digeser jari; konsol tetap muat satu layar.",
+  "versionCode": 4,
+  "versionName": "1.1.2",
+  "apkUrl": "https://github.com/nfdlstudio1/nanamix/releases/download/v1.1.2/NanaMix-1.1.2.apk",
+  "notes": "Perbaikan sentuh: layar tidak lagi ikut bergeser saat fader volume digeser.",
   "mandatory": false
 }
