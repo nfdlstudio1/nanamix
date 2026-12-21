@@ -1,7 +1,7 @@
 {
-  "versionCode": 4,
-  "versionName": "1.1.2",
-  "apkUrl": "https://github.com/nfdlstudio1/nanamix/releases/download/v1.1.2/NanaMix-1.1.2.apk",
-  "notes": "Perbaikan sentuh: layar tidak lagi ikut bergeser saat fader volume digeser.",
+  "versionCode": 5,
+  "versionName": "1.1.3",
+  "apkUrl": "https://github.com/nfdlstudio1/nanamix/releases/download/v1.1.3/NanaMix-1.1.3.apk",
+  "notes": "Semua slider EQ, FX, dan Dynamics kini bisa digeser mulus tanpa layar ikut bergerak.",
   "mandatory": false
 }
