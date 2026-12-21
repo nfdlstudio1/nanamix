@@ -1,7 +1,7 @@
 {
-  "versionCode": 1,
-  "versionName": "1.0.0",
-  "apkUrl": "https://github.com/nfdlstudio1/nanamix/releases/download/v1.0.0/NanaMix-1.0.0.apk",
-  "notes": "Rilis pertama NanaMix: mixer digital 3 channel mic + musik + master, EQ, FX, scenes, analyzer, dan recorder.",
+  "versionCode": 2,
+  "versionName": "1.1.0",
+  "apkUrl": "https://github.com/nfdlstudio1/nanamix/releases/download/v1.1.0/NanaMix-1.1.0.apk",
+  "notes": "Konsol mixer kini muat satu layar tanpa geser menyamping: 3 mic + musik + master selalu terlihat.",
   "mandatory": false
 }
