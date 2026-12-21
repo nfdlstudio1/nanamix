@@ -1,7 +1,7 @@
 {
-  "versionCode": 5,
-  "versionName": "1.1.3",
-  "apkUrl": "https://github.com/nfdlstudio1/nanamix/releases/download/v1.1.3/NanaMix-1.1.3.apk",
-  "notes": "Semua slider EQ, FX, dan Dynamics kini bisa digeser mulus tanpa layar ikut bergerak.",
+  "versionCode": 6,
+  "versionName": "1.2.0",
+  "apkUrl": "https://github.com/nfdlstudio1/nanamix/releases/download/v1.2.0/NanaMix-1.2.0.apk",
+  "notes": "Tampilan dipercantik sebagus prototipe: konsol gelap premium, warna aksen per channel, fader bercahaya, meter LED.",
   "mandatory": false
 }
