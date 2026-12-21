@@ -1,7 +1,7 @@
 {
-  "versionCode": 2,
-  "versionName": "1.1.0",
-  "apkUrl": "https://github.com/nfdlstudio1/nanamix/releases/download/v1.1.0/NanaMix-1.1.0.apk",
-  "notes": "Konsol mixer kini muat satu layar tanpa geser menyamping: 3 mic + musik + master selalu terlihat.",
+  "versionCode": 3,
+  "versionName": "1.1.1",
+  "apkUrl": "https://github.com/nfdlstudio1/nanamix/releases/download/v1.1.1/NanaMix-1.1.1.apk",
+  "notes": "Semua knob diganti slider geser yang mudah digeser jari; konsol tetap muat satu layar.",
   "mandatory": false
 }
